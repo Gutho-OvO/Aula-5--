@@ -1,0 +1,37 @@
+.pirata-one-regular {
+  font-family: "Pirata One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+  background: #000000;
+  color: #cfd8dc;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+.banner {
+  height: 70vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.banner-img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.75);
+}
+.banner-overlay {
+  z-index: 1;
+  text-align: center;
+  color: white;
+}
+.title {
+  font-size: 120px;
+  font-family: "Pirata One", system-ui;
+  margin-bottom: 10px;
+}
